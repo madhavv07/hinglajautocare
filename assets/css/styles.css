@@ -201,8 +201,10 @@ ol {
   text-decoration: none;
 }
 .brand-mark {
-  width: 56px;
-  height: auto;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  filter: drop-shadow(0 2px 6px rgba(200, 50, 76, 0.35));
 }
 .brand-text {
   display: flex;
@@ -910,31 +912,62 @@ ol {
 /* Mobile quick-contact bar */
 .mobile-bar {
   position: fixed;
-  inset: auto 0 0 0;
+  left: 0.6rem;
+  right: 0.6rem;
+  bottom: calc(0.6rem + env(safe-area-inset-bottom));
   z-index: 60;
   display: grid;
-  grid-template-columns: 1fr 1.2fr 1fr;
-  gap: 0.5rem;
-  padding: 0.6rem 0.75rem calc(0.6rem + env(safe-area-inset-bottom));
-  background: rgba(20, 22, 26, 0.96);
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  grid-template-columns: 1fr 1.5fr 1fr;
+  gap: 0.4rem;
+  padding: 0.4rem;
+  background: rgba(20, 22, 26, 0.9);
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 .mobile-bar a {
-  display: grid;
-  place-items: center;
-  min-height: 48px;
-  border-radius: 10px;
-  background: var(--crimson);
-  color: var(--white);
-  font-weight: 700;
-  font-size: 0.98rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 3px;
+  min-height: 52px;
+  border-radius: 14px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.01em;
   text-decoration: none;
+  transition: background-color 0.15s;
+}
+.mobile-bar a:active {
+  background: rgba(255, 255, 255, 0.1);
+}
+.mobile-bar svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+.mobile-bar a:first-child svg,
+.mobile-bar a:last-child svg {
+  fill: var(--crimson-light);
 }
 .mobile-bar a.mobile-bar-wa {
+  flex-direction: row;
+  gap: 0.5rem;
   background: var(--green);
+  color: #fff;
+  font-size: 0.98rem;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(18, 128, 74, 0.45);
 }
-.mobile-bar a:last-child {
-  background: rgba(255, 255, 255, 0.14);
+.mobile-bar a.mobile-bar-wa svg {
+  width: 22px;
+  height: 22px;
+  fill: #fff;
 }
 
 /* Larger screens */
