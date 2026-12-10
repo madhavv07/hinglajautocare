@@ -9,7 +9,7 @@
       content="Honest car repair and servicing near Science City, SG Highway, Sola and Chanakyapuri, Ahmedabad. Written estimate before any work. Pickup and drop within 15 km. Call or WhatsApp."
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="theme-color" content="#14161A" />
+    <meta name="theme-color" content="#482F6E" />
     <link rel="canonical" href="https://www.hinglajautocare.site/" />
 
     <meta property="og:type" content="website" />
@@ -38,20 +38,8 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <link rel="manifest" href="/site.webmanifest" />
 
-    <link
-      rel="preload"
-      href="/assets/fonts/space-grotesk-latin-wght-normal.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="/assets/fonts/inter-latin-wght-normal.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
+    <link rel="preload" href="/assets/fonts/barlow-condensed-700-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/barlow-400-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/css/styles.css" />
 
     <script type="application/ld+json">
@@ -167,24 +155,21 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="status-pill" id="open-status" role="status">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="open-status-text">Mon–Sat · 9:00 AM – 8:00 PM</span>
+        </p>
+        <p class="topbar-addr">Aashirwad Complex, Chanakyapuri Road, Ahmedabad</p>
+        <a class="topbar-phone" href="tel:+919426024517" data-track="call_click" data-loc="topbar">+91 94260 24517</a>
+      </div>
+    </div>
+
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a class="brand" href="#top" aria-label="Hinglaj Auto Care, home">
-          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
-            <defs>
-              <linearGradient id="bm-grad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#D8365A" />
-                <stop offset="1" stop-color="#5B3A8C" />
-              </linearGradient>
-            </defs>
-            <rect width="48" height="48" rx="12" fill="url(#bm-grad)" />
-            <path d="M7 22 C13 11 30 5 41 22 C34 16.5 25 14.5 18.5 16 C14 17 10 19 7 22 Z" fill="#fff" />
-            <path d="M17.3 26h4.4l-3 15h-4.4zM29.3 26h4.4l-3 15h-4.4zM19.5 31.5h9l-.7 3.5h-9z" fill="#fff" />
-          </svg>
-          <span class="brand-text">
-            <strong>Hinglaj</strong>
-            <span>Auto Care</span>
-          </span>
+          <img src="/assets/img/logo.svg" alt="Hinglaj Auto Care" width="168" height="60" />
         </a>
 
         <nav class="site-nav" id="site-nav" aria-label="Main">
@@ -216,28 +201,8 @@
     <main id="main">
       <!-- HERO -->
       <section class="hero" aria-labelledby="hero-title">
-        <picture class="hero-media">
-          <source media="(max-width: 700px)" srcset="/assets/img/hero-640.webp" type="image/webp" />
-          <source media="(max-width: 700px)" srcset="/assets/img/hero-640.jpg" />
-          <source srcset="/assets/img/hero-1280.webp" type="image/webp" />
-          <img
-            src="/assets/img/hero-1280.jpg"
-            alt=""
-            width="1280"
-            height="960"
-            fetchpriority="high"
-            decoding="async"
-          />
-        </picture>
-        <div class="hero-shade" aria-hidden="true"></div>
-
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="status-pill" id="open-status" role="status">
-              <span class="dot" aria-hidden="true"></span>
-              <span id="open-status-text">Mon–Sat · 9:00 AM – 8:00 PM</span>
-            </p>
-
             <h1 id="hero-title">
               Honest car repair in Ahmedabad.
               <span class="hero-accent">Estimate first, work after your yes.</span>
@@ -281,17 +246,32 @@
             </a>
           </div>
 
-          <aside class="job-card" aria-labelledby="jobcard-title">
-            <p class="job-card-label">Job card</p>
-            <h2 id="jobcard-title">How every visit works</h2>
-            <ol class="job-steps">
-              <li><span>1</span> We inspect your car</li>
-              <li><span>2</span> You get an itemised estimate</li>
-              <li><span>3</span> You say yes, or no</li>
-              <li><span>4</span> We repair, then test drive it with you</li>
-            </ol>
-            <p class="job-card-foot">No work starts before you approve the cost.</p>
-          </aside>
+          <div class="hero-visual">
+          <picture class="hero-media">
+            <source media="(max-width: 700px)" srcset="/assets/img/hero-640.webp" type="image/webp" />
+            <source media="(max-width: 700px)" srcset="/assets/img/hero-640.jpg" />
+            <source srcset="/assets/img/hero-1280.webp" type="image/webp" />
+            <img
+              src="/assets/img/hero-1280.jpg"
+              alt=""
+              width="1280"
+              height="960"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
+            <aside class="job-card" aria-labelledby="jobcard-title">
+              <p class="job-card-label">Job card</p>
+              <h2 id="jobcard-title">How every visit works</h2>
+              <ol class="job-steps">
+                <li><span>1</span> We inspect your car</li>
+                <li><span>2</span> You get an itemised estimate</li>
+                <li><span>3</span> You say yes, or no</li>
+                <li><span>4</span> We repair, then test drive it with you</li>
+              </ol>
+              <p class="job-card-foot">No work starts before you approve the cost.</p>
+            </aside>
+          </div>
         </div>
       </section>
 
@@ -725,7 +705,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>
-          <p class="footer-brand">Hinglaj Auto Care</p>
+          <img class="footer-logo" src="/assets/img/logo-white.svg" alt="Hinglaj Auto Care" width="180" height="65" loading="lazy" />
           <p>Reliable car repair and maintenance in Ahmedabad, with clear estimates and proper diagnostics.</p>
         </div>
         <nav aria-label="Footer">
