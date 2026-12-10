@@ -9,7 +9,7 @@ index.html          Page, SEO tags and JSON-LD (AutoRepair + FAQPage)
 assets/css/         Styles (design tokens, mobile-first layout)
 assets/js/main.js   GA4, open/closed status, service filter, estimate form -> WhatsApp
 assets/fonts/       Self-hosted Barlow Condensed and Barlow (brand fonts, latin)
-assets/img/         Hero (WebP + JPEG), OG image, original logo (colour + white)
+assets/img/         OG image and the original logo
 vercel.json         Clean URLs, security headers (CSP), asset caching
 favicon*, apple-touch-icon.png, site.webmanifest   Icon suite
 ```
