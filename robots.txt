@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hinglajautocare.site/sitemap.xml
+Sitemap: https://www.hinglajautocare.site/sitemap.xml
